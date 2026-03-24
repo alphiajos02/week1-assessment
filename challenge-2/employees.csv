@@ -1,0 +1,21 @@
+emp_id,name,department_id,title,salary,hire_date,status
+1001,Arun Kumar,10,Software Engineer,75000,2023-06-15,active
+1002,Priya Sharma,10,Senior Developer,95000,2021-03-01,active
+1003,Rahul Menon,20,Project Manager,110000,2019-08-20,active
+1004,Fatima Al-Rashid,10,Junior Developer,55000,2024-01-10,active
+1005,Mohammed Nasser,30,Business Analyst,82000,2022-05-14,active
+1006,Deepa Nair,20,Scrum Master,88000,2020-11-03,active
+1007,Sanjay Patel,10,DevOps Engineer,92000,2021-07-22,active
+1008,Lakshmi Rajan,30,Consultant,78000,2023-02-28,inactive
+1009,Ahmed Khalil,40,HR Manager,98000,2018-04-10,active
+1010,Anisha Gupta,10,QA Engineer,70000,2022-09-05,active
+1011,Vikram Singh,20,Program Director,135000,2017-01-15,active
+1012,Noor Hassan,30,Senior Consultant,105000,2020-06-01,active
+1013,Kavitha Sundaram,40,Recruiter,62000,2023-08-20,active
+1014,Rajesh Iyer,10,Tech Lead,115000,2019-02-14,active
+1015,Zara Mohammed,20,Delivery Manager,120000,2018-09-30,active
+1016,Suresh Nambiar,30,Junior Analyst,52000,2024-03-01,active
+1017,Amira Farooq,10,Intern,35000,2024-06-01,inactive
+1018,Ganesh Pillai,40,HR Coordinator,58000,2023-11-15,active
+1019,Riya Kapoor,10,Software Engineer,78000,2022-04-18,active
+1020,Omar Syed,20,Project Manager,108000,2020-01-20,active

@@ -1,0 +1,8 @@
+{
+  "departments": [
+    {"id": 10, "name": "Engineering", "location": "Abu Dhabi", "budget": 500000},
+    {"id": 20, "name": "Delivery", "location": "Abu Dhabi", "budget": 350000},
+    {"id": 30, "name": "Consulting", "location": "Kochi", "budget": 280000},
+    {"id": 40, "name": "Human Resources", "location": "Kochi", "budget": 180000}
+  ]
+}

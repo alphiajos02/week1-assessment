@@ -1,0 +1,34 @@
+EXPECTED OUTPUT REFERENCE (use to validate your solution)
+=========================================================
+
+SUMMARY:
+  Total requests: 30
+  Unique IPs: 5
+
+TOP 5 IPs (by request count):
+  192.168.1.100 — 9 requests
+  10.0.0.55     — 8 requests
+  172.16.0.23   — 5 requests
+  172.16.0.50   — 4 requests
+  192.168.1.200 — 4 requests
+
+STATUS CODES:
+  200 — 22 requests (73.3%)
+  401 — 3 requests  (10.0%)
+  403 — 2 requests  (6.7%)
+  500 — 2 requests  (6.7%)
+  201 — 1 request   (3.3%)
+
+HTTP METHODS:
+  GET    — 22 requests (73.3%)
+  POST   — 6 requests  (20.0%)
+  DELETE — 1 request    (3.3%)
+  PUT    — 1 request    (3.3%)
+
+ERRORS (4xx/5xx): 7 total
+
+SECURITY FLAGS:
+  10.0.0.55 — 3 failed login attempts → ALERT
+  (This IP had repeated 401 responses)
+
+NOTE: Your exact formatting may differ. Focus on correctness of numbers.

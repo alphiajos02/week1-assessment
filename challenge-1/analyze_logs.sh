@@ -20,3 +20,8 @@ while [[ $# -gt 0 ]]; do
 done
 
 echo "File: $file"
+total=$(wc -l < "$file")
+unique_ips=$(awk '{print $1}' "$file" | sort -u | wc -l)
+
+echo "Total: $total"
+echo "Unique IPs: $unique_ips"
